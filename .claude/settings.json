@@ -1,6 +1,8 @@
 {
   "enabledPlugins": {
-    "fa-platform-plugin@tibber-claude-plugins": true
+    "fa-platform-plugin@tibber-claude-plugins": true,
+    "csharp-lsp@claude-plugins-official": true,
+    "platform-engineering-skills@tibber-claude-plugins": true
   },
   "extraKnownMarketplaces": {
     "tibber-claude-plugins": {
@@ -8,6 +10,13 @@
         "source": "github",
         "repo": "tibber/claude-plugins"
       }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
     }
-  }
+  },
+  "autoMemoryEnabled": false
 }
